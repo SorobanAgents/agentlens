@@ -1,0 +1,41 @@
+{
+  "name": "@sorobanagents/agentlens",
+  "version": "1.0.0",
+  "description": "Autonomous Sensory, Visual & Real-Execution Verification Council for AI Agents on Stellar & Soroban",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "agentlens": "./dist/cli/agentlens-cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli/agentlens-cli.js",
+    "audit": "node dist/cli/agentlens-cli.js audit",
+    "test": "node --test test/*.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SorobanAgents/agentlens.git"
+  },
+  "keywords": [
+    "stellar",
+    "soroban",
+    "ai-agents",
+    "sensory-council",
+    "visual-audit",
+    "real-driver",
+    "mcp",
+    "quality-attestation",
+    "smart-contracts"
+  ],
+  "author": "SorobanAgents <sparkysolutions10@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.6.0",
+    "@stellar/stellar-sdk": "^13.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
