@@ -149,3 +149,15 @@ AgentLens is built as a **foundational quality protocol** for the entire Stellar
 ## 📄 License
 
 MIT © [SorobanAgents](https://github.com/SorobanAgents)
+
+## Live Soroban Protocol 30 Deployment (Testnet)
+
+- **Contract ID:** `CB2DFWN2BPH5MOGMNUGSMUCOBI5RBVYMHZRZYCTKQTVMOY7WXYBZC4HR`
+- **Explorer:** https://stellar.expert/explorer/testnet/contract/CB2DFWN2BPH5MOGMNUGSMUCOBI5RBVYMHZRZYCTKQTVMOY7WXYBZC4HR
+- **SAC Token (Testnet XLM):** `CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC`
+- **WASM SHA-256:** `cf5f8d7936e1d65b124e52872a249bca6b610547506526bea6164935aa300991` (22.16 KB)
+
+### Verified Live Transactions
+- `initTx`: `2ada28393b95caa5dbd0747e26f8379ac485d3f002989cfc4740e7d966ca8bc0`
+- `stakeAuditorBondTx`: `5ec0539b26b71913b1c0e85b8abec074dfca3edeb35bd26c9be75725d42a86a1`
+- `recordAttestationTx`: `5471b591e81bbfbf51834fba508a742efcf93c9263464d23dbca1ee784d53411`

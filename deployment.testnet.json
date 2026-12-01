@@ -1,0 +1,15 @@
+{
+  "contractId": "CB2DFWN2BPH5MOGMNUGSMUCOBI5RBVYMHZRZYCTKQTVMOY7WXYBZC4HR",
+  "wasmHashHex": "cf5f8d7936e1d65b124e52872a249bca6b610547506526bea6164935aa300991",
+  "wasmSizeKb": "22.16",
+  "uploadTxHash": "a5cea7a20a2996bd83cd81984f4cce1a095e77148740c6170abd3b751573faaf",
+  "createTxHash": "f864ccbc1401f2e1e267519400bdc76f7d6d77fa47832df865fb4eee88e1cb98",
+  "network": "Stellar Testnet",
+  "tokenAddress": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+  "explorerUrl": "https://stellar.expert/explorer/testnet/contract/CB2DFWN2BPH5MOGMNUGSMUCOBI5RBVYMHZRZYCTKQTVMOY7WXYBZC4HR",
+  "verifiedTxs": {
+    "initTx": "2ada28393b95caa5dbd0747e26f8379ac485d3f002989cfc4740e7d966ca8bc0",
+    "stakeAuditorBondTx": "5ec0539b26b71913b1c0e85b8abec074dfca3edeb35bd26c9be75725d42a86a1",
+    "recordAttestationTx": "5471b591e81bbfbf51834fba508a742efcf93c9263464d23dbca1ee784d53411"
+  }
+}
