@@ -4,6 +4,23 @@ import { MCPSwarmAuditor } from './mcp-swarm.js';
 import { SorobanAttestor } from './soroban-attestor.js';
 import { TargetConfig, CouncilAuditReport } from '../types/index.js';
 
+export const OVERALL_PRODUCTION_THRESHOLD = 95;
+export const AXIS_PRODUCTION_THRESHOLD = 90;
+
+export function evaluateCouncilScores(
+  visualScore: number,
+  driverScore: number,
+  mcpScore: number
+): { overallScore: number; isProductionGrade: boolean } {
+  const overallScore = Math.round((visualScore + driverScore + mcpScore) / 3);
+  const isProductionGrade =
+    overallScore >= OVERALL_PRODUCTION_THRESHOLD &&
+    visualScore >= AXIS_PRODUCTION_THRESHOLD &&
+    driverScore >= AXIS_PRODUCTION_THRESHOLD &&
+    mcpScore >= AXIS_PRODUCTION_THRESHOLD;
+  return { overallScore, isProductionGrade };
+}
+
 export class AgentLensCouncil {
   private visualEye = new VisualEyeAuditor();
   private realDriver = new RealDriverAuditor();
@@ -30,8 +47,11 @@ export class AgentLensCouncil {
     const mcp = await this.mcpSwarm.auditMCP(config.url, config.mcpCommand, config.mcpArgs);
 
     // 4. Score Aggregation
-    const overallScore = Math.round((visual.visualScore + driver.driverScore + mcp.mcpScore) / 3);
-    const isProductionGrade = overallScore >= 95 && visual.visualScore >= 90 && driver.driverScore >= 90 && mcp.mcpScore >= 90;
+    const { overallScore, isProductionGrade } = evaluateCouncilScores(
+      visual.visualScore,
+      driver.driverScore,
+      mcp.mcpScore
+    );
 
     const baseReport: Omit<CouncilAuditReport, 'ipfsReportCid' | 'sorobanTxHash' | 'contractAttestationId'> = {
       targetId: config.targetId,
