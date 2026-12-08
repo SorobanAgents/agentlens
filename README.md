@@ -161,3 +161,17 @@ MIT © [SorobanAgents](https://github.com/SorobanAgents)
 - `initTx`: `2ada28393b95caa5dbd0747e26f8379ac485d3f002989cfc4740e7d966ca8bc0`
 - `stakeAuditorBondTx`: `5ec0539b26b71913b1c0e85b8abec074dfca3edeb35bd26c9be75725d42a86a1`
 - `recordAttestationTx`: `5471b591e81bbfbf51834fba508a742efcf93c9263464d23dbca1ee784d53411`
+
+## CLI Verification & Auditor Bond Lookup
+
+Verify a local audit report file's SHA-256 hash against the on-chain Soroban attestation:
+
+```bash
+agentlens verify <targetId> <reportFile> [--dry-run] [--caller <G...>] [--contract <C...>] [--rpc <url>]
+```
+
+Inspect auditor bond and attestation verification status for a target:
+
+```bash
+agentlens bond <targetId> [--dry-run] [--caller <G...>] [--contract <C...>] [--rpc <url>]
+```
